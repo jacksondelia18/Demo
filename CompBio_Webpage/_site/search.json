@@ -2,8 +2,15 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Jackson D’Elia",
     "section": "",
-    "text": "About this site"
+    "text": "Wildlife biologist, science communicator, tiring\ninsert Projects here"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CompBio_Webpage",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   }
 ]
